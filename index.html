@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiểm tra cuối kỳ 1 – Tiếng Anh 10 – Đề 1</title>
+<style>
+:root{--ink:#17243a;--muted:#66758b;--line:#e4eaf2;--blue:#2457d6;--pale:#f3f6fb;--green:#16834a;--red:#c43d48;--amber:#a45b00}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:12px 17px;font-weight:700}
+.wrap{max-width:1080px;margin:auto;padding:16px}.top{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:16px;box-shadow:0 5px 22px #17243a0a}
+h1{font-size:clamp(21px,4vw,30px);line-height:1.25;margin:0 0 6px}.sub{color:var(--muted);margin:0}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.pill{background:#eef3ff;color:#2449a6;border-radius:999px;padding:6px 11px;font-size:14px;font-weight:700}
+#timer{margin-left:auto;background:#17243a;color:white;font-variant-numeric:tabular-nums;font-weight:800;font-size:20px;padding:7px 14px;border-radius:12px}#timer.warn{background:#b52f3d}
+.progressbox{margin-top:14px}.progressline{height:9px;background:#e8edf5;border-radius:99px;overflow:hidden}.progressfill{height:100%;width:0;background:var(--blue);transition:width .2s}.stats{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:5px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 5px 22px #17243a08}
+.side{position:sticky;top:12px}.side h3{margin:0 0 10px}.navgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}.navbtn{padding:8px 0;background:#edf1f7;color:#526078;border:1px solid transparent}.navbtn.done{background:#e2f5e9;color:#126c3d}.navbtn.flag{outline:2px solid #e6a23c;outline-offset:1px}.navbtn.current{border-color:var(--blue);background:#e9efff;color:#1f49b4}
+.legend{font-size:12px;color:var(--muted);margin-top:12px;display:grid;gap:4px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:#edf1f7}.dot.green{background:#8bd5a7}.dot.orange{background:#e6a23c}
+.section{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#526078;font-weight:800;margin-bottom:8px}.qnum{font-size:13px;color:var(--muted);font-weight:700}.question{font-size:18px;font-weight:650;margin:5px 0 16px;line-height:1.5}.passage{background:#f7f9fc;border-left:4px solid #9aafd9;padding:14px;border-radius:8px;margin:12px 0 16px}.options{display:grid;gap:9px}.opt{display:flex;gap:11px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;min-height:48px}.opt:has(input:checked){border-color:var(--blue);background:#f0f4ff}.opt input{margin-top:5px;accent-color:var(--blue);width:18px;height:18px;flex:none}.opt strong{min-width:20px}.answer{width:100%;border:1px solid #ccd5e2;border-radius:12px;padding:13px;min-height:48px;resize:vertical}.actions{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:20px}.primary{background:var(--blue);color:white}.secondary{background:#edf1f7;color:#26364e}.flagbtn{background:#fff5e7;color:#925000}.danger{background:#b52f3d;color:#fff}.muted{color:var(--muted);font-size:13px}.start{max-width:620px;margin:7vh auto}.start label{display:block;font-weight:700;margin:14px 0 6px}.start input{width:100%;padding:13px;border:1px solid #ccd5e2;border-radius:12px}.hidden{display:none!important}.result h2{margin-top:0}.score{font-size:42px;font-weight:850;color:var(--blue);line-height:1.2}.resultgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.metric{background:#f4f7fb;border-radius:12px;padding:12px}.metric b{display:block;font-size:21px}.reviewitem{border-top:1px solid var(--line);padding:14px 0}.good{color:var(--green);font-weight:750}.bad{color:var(--red);font-weight:750}.blank{color:var(--amber);font-weight:750}
+@media(max-width:760px){.wrap{padding:10px}.layout{grid-template-columns:1fr}.side{position:static;order:-1}.panel{padding:16px}.navgrid{grid-template-columns:repeat(10,1fr)}.question{font-size:17px}.meta{align-items:center}#timer{margin-left:0}.resultgrid{grid-template-columns:repeat(2,1fr)}}
+@media print{body{background:white}.no-print,#exam,#start{display:none!important}.wrap{max-width:none;padding:0}.panel,.top{box-shadow:none;border:0}.reviewitem{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section id="start" class="panel start">
+ <div class="section">BÀI KIỂM TRA TRỰC TUYẾN</div>
+ <h1>Kiểm tra cuối kỳ 1 – Tiếng Anh 10 – Đề 1</h1>
+ <p class="sub">Thời gian làm bài: 35 phút · 30 câu · Thang điểm 10</p>
+ <label for="student">Họ và tên học sinh <span style="color:#c43d48">*</span></label>
+ <input id="student" autocomplete="name" placeholder="Nhập họ và tên">
+ <label for="className">Lớp (không bắt buộc)</label>
+ <input id="className" placeholder="Ví dụ: 10A1">
+ <p class="muted">Đồng hồ bắt đầu chạy khi nhấn nút bên dưới. Bài làm được lưu trên trình duyệt này; không xóa dữ liệu trình duyệt trong khi làm bài.</p>
+ <button class="primary" style="width:100%;margin-top:12px" onclick="startExam()">BẮT ĐẦU LÀM BÀI</button>
+</section>
+<div id="exam" class="hidden">
+ <header class="top">
+  <h1>Kiểm tra cuối kỳ 1 – Tiếng Anh 10 – Đề 1</h1><p class="sub" id="studentLine"></p>
+  <div class="meta"><span class="pill">30 câu hỏi</span><span class="pill">35 phút</span><span class="pill" id="answeredPill">Đã trả lời: 0/30</span><span id="timer">35:00</span></div>
+  <div class="progressbox"><div class="progressline"><div class="progressfill" id="progress"></div></div><div class="stats"><span id="progressText">0% hoàn thành</span><span id="remainingText">Còn 30 câu</span></div></div>
+ </header>
+ <div class="layout">
+  <main class="panel">
+   <div id="questionArea"></div>
+   <div class="actions no-print">
+    <button class="secondary" onclick="move(-1)" id="prevBtn">← Previous</button>
+    <button class="flagbtn" onclick="toggleFlag()" id="flagBtn">⚑ Đánh dấu xem lại</button>
+    <button class="primary" onclick="move(1)" id="nextBtn">Next →</button>
+   </div>
+   <div class="actions no-print"><button class="danger" onclick="submitExam(false)">NỘP BÀI</button><span class="muted">Bạn có thể kiểm tra lại các câu trước khi nộp.</span></div>
+  </main>
+  <aside class="panel side no-print">
+   <h3>Điều hướng câu hỏi</h3><div class="navgrid" id="nav"></div>
+   <div class="legend"><span><i class="dot green"></i>Đã trả lời</span><span><i class="dot"></i>Chưa trả lời</span><span><i class="dot orange"></i>Đánh dấu xem lại</span></div>
+  </aside>
+ </div>
+</div>
+<section id="result" class="panel result hidden"></section>
+</div>
+<script>
+const KEY='english10_final1_exam_v1', DURATION=35*60*1000;
+const passageMusic='Music is an important part of our lives. It helps us ____(9)_____ after a long day and brings people together. Many teenagers enjoy listening to music while they study because it makes them feel more ______(10)_______. There are many _____(11)______ of music, such as pop, rock, classical, and jazz, so everyone can find something they like. Music can also express our feelings when there are not enough words. Some people learn to play instruments like the piano or guitar to enjoy music even more. Overall, music makes life more colorful and helps us connect with others in a ______(12)______ way.';
+const passageVolunteer='There are many kinds of voluntary work that people can do to help their communities. One common type is teaching children in need. Volunteers can help them with school subjects, read stories, or teach life skills. Another popular activity is cleaning the environment. Many young people join groups to collect trash on beaches, plant trees, or protect local parks. Some volunteers also work in hospitals or nursing homes. They spend time talking to elderly people or helping nurses with simple tasks. In addition, many organizations need volunteers to prepare food and give it to poor families. Each type of voluntary work brings different benefits. Volunteers can learn new skills, become more confident, and make new friends. Helping others also gives people a strong sense of purpose and happiness. Volunteering makes communities safer, cleaner, and more caring. It teaches us to share, support one another, and appreciate what we have. Overall, voluntary work helps both the community and the volunteers themselves.';
+const qs=[
+{n:1,s:'Choose the best answers to complete the sentences.',q:'There are many ___________ participants in this show.',o:['talent','talented','talenting','talents'],a:'B'},
+{n:2,s:'Choose the best answers to complete the sentences.',q:'Students often avoid ___________ too much time on social media.',o:['spend','to spend','spending','spent'],a:'C'},
+{n:3,s:'Choose the best answers to complete the sentences.',q:'We are really looking forward to her ___________ this Sunday.',o:['perform','performed','performer','performance'],a:'D'},
+{n:4,s:'Choose the best answers to complete the sentences.',q:'My father ___________ this laptop since 2020.',o:['has used','used','uses','is using'],a:'A'},
+{n:5,s:'Choose the best answers to complete the sentences.',q:'Our volunteer club received a lot of _____________ from students and parents.',o:['donations','donating','donated','donators'],a:'A'},
+{n:6,s:'Choose the best answers to complete the sentences.',q:'I wanted to join the robotics club, ___________ I didn’t have enough free time.',o:['and','but','so','or'],a:'B'},
+{n:7,s:'Choose the best answers to complete the sentences.',q:'You can store thousands of songs on this ___________.',o:['experiment','device','equipment','laboratory'],a:'B'},
+{n:8,s:'Choose the best answers to complete the sentences.',q:'They were walking to school when it ___________ to rain.',o:['starts','started','was starting','start'],a:'B'},
+{n:9,s:'Choose the letter A, B, C, or D that best fits each of the numbered blanks.',q:'Music passage – blank (9): '+passageMusic,o:['relax','study','cry','change'],a:'A'},
+{n:10,s:'Choose the letter A, B, C, or D that best fits each of the numbered blanks.',q:'Music passage – blank (10): '+passageMusic,o:['levels','kinds','numbers','stories'],a:'A'},
+{n:11,s:'Choose the letter A, B, C, or D that best fits each of the numbered blanks.',q:'Music passage – blank (11): '+passageMusic,o:['relax','relaxed','relaxing','relaxation'],a:'D'},
+{n:12,s:'Choose the letter A, B, C, or D that best fits each of the numbered blanks.',q:'Music passage – blank (12): '+passageMusic,o:['boring','meaningful','difficult','silent'],a:'B'},
+{n:13,s:'Read the following passage and answer the questions.',q:'What is one common type of voluntary work mentioned in the passage?',o:['Building houses','Teaching children in need','Selling books','Working at a library'],a:'B',p:passageVolunteer},
+{n:14,s:'Read the following passage and answer the questions.',q:'What do volunteers often do to help protect the environment?',o:['Cook meals for students','Collect trash and plant trees','Build new parks','Paint walls in schools'],a:'B',p:passageVolunteer},
+{n:15,s:'Read the following passage and answer the questions.',q:'Which of the following is a benefit of volunteering?',o:['Making a lot of money','Traveling to many countries','Having more free time','Learning new skills and becoming more confident'],a:'D',p:passageVolunteer},
+{n:16,s:'Read the following passage and answer the questions.',q:'According to the passage, voluntary work helps communities become ____________.',o:['richer and larger','safer, cleaner, and more caring','more crowded','more expensive to live in'],a:'B',p:passageVolunteer},
+{n:17,s:'Mark the letter A, B, C, or D to indicate the correct arrangement.',q:'Arrange the sentences to make a meaningful exchange:\\na. Lan: I think we should start by keeping our neighborhood clean. Maybe we can organize a weekend clean-up.\\nb. Lan: Yes, and after that, we could start a small project to help elderly people in our area.\\nc. Nam: That sounds great! We can also encourage other students to join us.\\nd. Nam: Hey Lan, what do you think we can do to make our community better?',o:['d-a-b-c','d-a-c-b','c-b-d-a','c-b-a-d'],a:'A'},
+{n:18,s:'Mark the letter A, B, C, or D to indicate the correct arrangement.',q:'Arrange the sentences to make a meaningful exchange:\\na. Lan: Yes, I do. Music helps me relax. How about you?\\nb. Nam: I listen to pop music. It makes me feel energetic. What type do you like?\\nc. Nam: Hi Lan, do you usually listen to music after school?\\nd. Lan: I enjoy classical music because it helps me concentrate while studying.',o:['d-a-b-c','d-a-c-b','c-a-b-d','c-d-a-b'],a:'C'},
+{n:19,s:'Choose the word(s) CLOSEST in meaning to the underlined word(s).',q:'The volunteers collected trash on the beach. (collected)',o:['picked up','put down','threw away','ignored'],a:'A'},
+{n:20,s:'Choose the word(s) OPPOSITE in meaning to the underlined word(s).',q:'Many people think music is useful for studying. (useful)',o:['useless','quiet','simple','heavy'],a:'A'},
+{n:21,s:'PHẦN TỰ LUẬN – Fill in the blanks with a suitable conjunction (and / but / or / so).',q:'My sister enjoys listening to music, …………….. she doesn’t like loud concerts.',type:'text',a:['but']},
+{n:22,s:'Write ONE sentence from the two given sentences, using an appropriate conjunction (but/ so/ or/ and).',q:'The volunteers were tired. They didn’t stop helping the children.',type:'text',a:['the volunteers were tired but they didn’t stop helping the children','the volunteers were tired, but they didn’t stop helping the children']},
+{n:23,s:'Give the correct word form in bracket.',q:'Small acts of kindness by volunteers can create a positive (different) …………………. in society.',type:'text',a:['difference']},
+{n:24,s:'Complete each sentence using the gerund or the to-infinitive form.',q:'Sarah suggested (donate) ……………………………… some old clothes to the community center.',type:'text',a:['donating']},
+{n:25,s:'Rearrange the following words to make a correct sentence.',q:'Classical music / helps / concentrate / me / to / studying / while /.',type:'text',a:['classical music helps me to concentrate while studying','classical music helps me concentrate while studying']},
+{n:26,s:'Rewrite the following sentence without changing its original meaning.',q:'Protecting the environment is necessary for a better community.\\nBegin: It is necessary …',type:'text',a:['it is necessary to protect the environment for a better community']},
+{n:27,s:'Give the correct form of the verbs in brackets.',q:'I (meet) …………………….. my old friend while I was shopping at the mall.',type:'text',a:['met']},
+{n:28,s:'Give the correct form of the verbs in brackets.',q:'The students (just complete) ………………. the assignment.',type:'text',a:['have just completed']},
+{n:29,s:'Complete the sentences beginning with the given words.',q:'We need more volunteers to …………………………………………..………………….………….',type:'text',a:['help the community','help their community','help people in need'],suggest:true},
+{n:30,s:'Use your own words to make a meaningful sentence using the word in the bracket.',q:'(invention)',type:'text',a:['the invention has changed the way people live and work'],suggest:true}
+];
+let state=null,idx=0,tick=null;
+function norm(s){return (s||'').toLowerCase().trim().replace(/[.,!?;:]/g,'').replace(/\s+/g,' ')}
+function save(){localStorage.setItem(KEY,JSON.stringify(state))}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
+function startExam(){
+ const name=document.getElementById('student').value.trim();if(!name){alert('Vui lòng nhập họ và tên trước khi bắt đầu.');return}
+ if(load()){alert('Trình duyệt đã có lượt làm bài được lưu. Hệ thống sẽ khôi phục lượt làm bài đó.');restore();return}
+ const now=Date.now();state={name,cls:document.getElementById('className').value.trim(),start:now,end:now+DURATION,answers:{},flags:[],submitted:false};save();showExam();tick=setInterval(updateTimer,500)
+}
+function restore(){state=load();if(!state)return;if(state.submitted){showResult();return}if(Date.now()>=state.end){finish(true);return}showExam();tick=setInterval(updateTimer,500)}
+function showExam(){document.getElementById('start').classList.add('hidden');document.getElementById('exam').classList.remove('hidden');document.getElementById('studentLine').textContent=state.name+(state.cls?' · '+state.cls:'');renderNav();renderQuestion();updateProgress();updateTimer()}
+function renderNav(){const nav=document.getElementById('nav');nav.innerHTML='';qs.forEach((q,i)=>{const b=document.createElement('button');b.className='navbtn';b.textContent=q.n;b.onclick=()=>{idx=i;renderQuestion()};b.id='nav'+i;nav.appendChild(b)});updateNav()}
+function updateNav(){qs.forEach((q,i)=>{const b=document.getElementById('nav'+i);if(!b)return;b.className='navbtn'+(hasAnswer(i)?' done':'')+(state.flags.includes(i)?' flag':'')+(idx===i?' current':'')})}
+function hasAnswer(i){const a=state.answers[i];return a!==undefined&&a!==''}
+function renderQuestion(){const q=qs[idx],area=document.getElementById('questionArea');let h=`<div class="section">${q.s}</div><div class="qnum">Câu ${q.n} / 30</div><div class="question">${q.q.replace(/\n/g,'<br>')}</div>`;
+ if(q.p)h+=`<div class="passage">${q.p}</div>`;
+ if(q.type==='text'){h+=`<textarea class="answer" id="textAnswer" rows="3" placeholder="Nhập câu trả lời của bạn...">${state.answers[idx]||''}</textarea><p class="muted">Nhập câu trả lời đầy đủ. Chú ý chính tả và cấu trúc câu.</p>`}
+ else{h+='<div class="options">'+q.o.map((o,j)=>`<label class="opt"><input type="radio" name="answer" value="${'ABCD'[j]}" ${state.answers[idx]==='ABCD'[j]?'checked':''}><strong>${'ABCD'[j]}.</strong><span>${o}</span></label>`).join('')+'</div>'}
+ area.innerHTML=h;
+ if(q.type==='text'){document.getElementById('textAnswer').addEventListener('input',e=>{state.answers[idx]=e.target.value;save();updateProgress();updateNav()})}
+ else{area.querySelectorAll('input').forEach(el=>el.addEventListener('change',e=>{state.answers[idx]=e.target.value;save();updateProgress();updateNav()}))}
+ document.getElementById('prevBtn').disabled=idx===0;document.getElementById('nextBtn').disabled=idx===qs.length-1;document.getElementById('flagBtn').textContent=state.flags.includes(idx)?'⚑ Bỏ đánh dấu':'⚑ Đánh dấu xem lại';updateNav()
+}
+function move(d){if(qs[idx].type==='text'){const el=document.getElementById('textAnswer');if(el)state.answers[idx]=el.value;save()}idx=Math.max(0,Math.min(qs.length-1,idx+d));renderQuestion()}
+function toggleFlag(){if(state.flags.includes(idx))state.flags=state.flags.filter(x=>x!==idx);else state.flags.push(idx);save();updateNav();document.getElementById('flagBtn').textContent=state.flags.includes(idx)?'⚑ Bỏ đánh dấu':'⚑ Đánh dấu xem lại'}
+function updateProgress(){const n=qs.filter((q,i)=>hasAnswer(i)).length;document.getElementById('answeredPill').textContent=`Đã trả lời: ${n}/30`;document.getElementById('progress').style.width=(n/30*100)+'%';document.getElementById('progressText').textContent=Math.round(n/30*100)+'% hoàn thành';document.getElementById('remainingText').textContent='Còn '+(30-n)+' câu';}
+function updateTimer(){if(!state||state.submitted)return;const ms=Math.max(0,state.end-Date.now()),s=Math.ceil(ms/1000);document.getElementById('timer').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');document.getElementById('timer').classList.toggle('warn',s<=300);if(ms<=0)finish(true)}
+function submitExam(auto){if(state.submitted)return;const blank=qs.filter((q,i)=>!hasAnswer(i)).length;if(!auto){const msg=blank?`Bạn còn ${blank} câu chưa trả lời. Bạn có chắc chắn muốn nộp bài?`:'Bạn có chắc chắn muốn nộp bài?';if(!confirm(msg))return}finish(auto)}
+function grade(q,i){const v=state.answers[i]||'';if(q.type!=='text')return v===q.a?1:0;const nv=norm(v);if(q.suggest){if(!nv)return 0;const words=nv.split(' ');if(q.n===29)return (/volunteer/.test(nv)||/help/.test(nv))&&(/community|people|need|poor|elderly|environment/.test(nv))?1:0;return /invention/.test(nv)&&nv.split(' ').length>=5?1:0}return q.a.some(x=>norm(x)===nv)?1:0}
+function finish(auto){if(state.submitted)return;state.submitted=true;state.submittedAt=Date.now();state.auto=auto;save();if(tick)clearInterval(tick);showResult()}
+function showResult(){document.getElementById('start').classList.add('hidden');document.getElementById('exam').classList.add('hidden');const box=document.getElementById('result');box.classList.remove('hidden');const correct=qs.reduce((s,q,i)=>s+grade(q,i),0),score=Math.round(correct/30*1000)/100,wrong=qs.filter((q,i)=>hasAnswer(i)&&!grade(q,i)).length,blank=30-correct-wrong,elapsed=Math.max(0,Math.round(((state.submittedAt||Date.now())-state.start)/1000));const fmt=t=>new Date(t).toLocaleString('vi-VN');
+ let h=`<div class="section">KẾT QUẢ BÀI KIỂM TRA</div><h2>${state.name}</h2><p class="sub">${state.cls||'Không cung cấp lớp'} · Kiểm tra cuối kỳ 1 – Tiếng Anh 10 – Đề 1</p><div class="score">${score.toFixed(2)} / 10</div><div class="resultgrid"><div class="metric"><b>${correct}/30</b><span>Câu được tính đúng</span></div><div class="metric"><b>${wrong}</b><span>Câu sai</span></div><div class="metric"><b>${blank}</b><span>Câu bỏ trống</span></div></div><p class="muted">Bắt đầu: ${fmt(state.start)}<br>Nộp bài: ${fmt(state.submittedAt||Date.now())}<br>Thời gian thực tế: ${Math.floor(elapsed/60)} phút ${elapsed%60} giây<br>${state.auto?'Bài được tự động nộp khi hết giờ.':'Bài đã được nộp.'}</p><p class="muted">Điểm được tính theo công thức: số câu đúng ÷ 30 × 10, làm tròn 2 chữ số thập phân. Mỗi câu có giá trị bằng nhau.</p><div class="no-print"><button class="primary" onclick="window.print()">IN KẾT QUẢ</button></div><h3>Chi tiết bài làm</h3>`;
+ qs.forEach((q,i)=>{const ans=state.answers[i]||'',g=grade(q,i),right=q.type==='text'?q.a[0]:'ABCD'[q.o.indexOf(q.o['ABCD'.indexOf(q.a)])];let correctText=q.type==='text'?q.a[0]:q.a+'. '+q.o['ABCD'.indexOf(q.a)];let shown=q.type==='text'?(ans||'Bỏ trống'):(ans?ans+'. '+q.o['ABCD'.indexOf(ans)]:'Bỏ trống');h+=`<div class="reviewitem"><b>Câu ${q.n}.</b> ${q.q.replace(/\n/g,'<br>')}<p>Học sinh trả lời: ${shown}</p><p>Đáp án: ${correctText}</p><span class="${g?'good':ans?'bad':'blank'}">${g?'ĐƯỢC TÍNH ĐÚNG':ans?'CHƯA ĐÚNG':'BỎ TRỐNG'}</span>${q.suggest?'<p class="muted">Câu trả lời mở được đối chiếu bằng từ khóa cơ bản; giáo viên nên rà soát các cách diễn đạt tương đương trước khi chốt điểm.</p>':''}</div>`});
+ box.innerHTML=h}
+(function init(){const s=load();if(s){state=s;if(s.submitted)showResult();else restore()}})();
+</script>
+</body></html>
